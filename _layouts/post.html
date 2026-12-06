@@ -10,6 +10,7 @@ layout: default
     <p class="byline">{% include date.html d=page.date %}{% if page.people %} · {{ page.people }}{% endif %}</p>
     <div class="orn">۞</div>
   </header>
+  {% if page.image %}{% include figure.html p=page %}{% endif %}
   <div class="matn">
 {{ content }}
   </div>
