@@ -75,10 +75,11 @@ nav a{color:var(--ink);margin:0 1rem;font-weight:700}
   html{font-size:17px}.logo{font-size:2.6rem}nav a{margin:0 .4rem}
   .lead{padding:1rem}.lead h2{font-size:1.7rem}.maqala h1{font-size:1.9rem}
 }
-/* الصور */
-.sura{margin:1rem 0 2rem;text-align:center}
-.sura img{width:100%;max-height:520px;object-fit:cover;border:1px solid var(--rule);padding:4px;background:var(--paper2)}
-.sura figcaption{font-size:.85rem;color:var(--muted);margin-top:.3rem}
-.sura .credit{font-size:.75rem}
-.lead-img{width:100%;max-height:420px;object-fit:cover;border:1px solid var(--rule);margin-bottom:.6rem;display:block}
-.card-img{width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--rule);margin-top:.4rem;display:block}
+/* الصور: مقاس موحّد 16:9 */
+.sura{margin:1rem auto 2rem;max-width:640px;text-align:center}
+.sura img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule);padding:3px;background:var(--paper2)}
+.sura figcaption{font-size:.7rem;line-height:1.6;color:var(--muted);margin-top:.35rem}
+.sura .credit{font-size:.65rem;opacity:.85}
+.lead-img{display:block;width:100%;max-width:640px;margin:0 auto .6rem;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule)}
+.card-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule);margin-top:.4rem}
+img{max-width:100%;height:auto}

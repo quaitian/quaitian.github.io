@@ -1,5 +1,5 @@
 title: "مُسامَرات الشعوب"
-tagline: "صحيفةٌ يوميةٌ تنقل إلى العربية ما يُكتب في ثقافات الأمم وأساطيرها وعاداتها"
+tagline: "صحيفةٌ يوميةٌ تنقل إلى العربية ما يُكتب في ثقافات الأمم وتاريخها وغرائبها"
 description: "مقالات مترجمة بتصرف في ثقافات الشعوب والأساطير والحكايات الشعبية والطقوس والمعتقدات، بأسلوب كتّاب العربية في مطلع القرن العشرين."
 lang: ar
 url: "https://quaitian.github.io"
@@ -11,3 +11,4 @@ exclude: [README.md, EDITORIAL.md, Gemfile, Gemfile.lock]
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: post}
+future: false
