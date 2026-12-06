@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{%- assign bab = site.data.abwab[page.bab] -%}
+<article class="maqala">
+  <header>
+    {% if bab %}<a class="bab" href="{{ '/abwab/' | relative_url }}#{{ page.bab }}">{{ bab.name }}</a>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+    <p class="byline">{% include date.html d=page.date %}{% if page.people %} · {{ page.people }}{% endif %}</p>
+    <div class="orn">۞</div>
+  </header>
+  <div class="matn">
+{{ content }}
+  </div>
+  <aside class="asl">
+    <h2>الأصل</h2>
+    <p>نُقلت هذه المقالة بتصرّف عن: <a href="{{ page.source_url }}" rel="noopener" target="_blank">{{ page.source_title }}</a>{% if page.source_author %}، بقلم {{ page.source_author }}{% endif %}{% if page.source_site %}، منشورة في {{ page.source_site }}{% endif %}{% if page.source_lang %} ({{ page.source_lang }}){% endif %}.</p>
+  </aside>
+  <nav class="next-prev">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">« {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} »</a>{% endif %}
+  </nav>
+</article>
